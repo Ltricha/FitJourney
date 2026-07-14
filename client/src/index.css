@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  /* font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale; */
+
+  --primary-color: #3F8644;
+  --bg-color: #F5F6F5;
+  --bg-secondary-color: #FFFFFF;
+
+  background: var(--bg-color);
+}
+
+
+@theme {
+  --color-primary: #3F8644;
+  --color-background-primary: #F5F6F5;
+  --color-background-secondary: #FFFFFF;
+
+  --color-dark: #000000;
+  --color-light: #FFFFFF;
+
+  --radius-default: 12px;
+
+
+}
+
+
+@layer base {}
+
+
+@layer components {
+  .button {
+    @apply bg-primary p-1.5 rounded-default text-light;
+  }
+}
+
+@layer utilities {}
+
+
+
+#root {}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+
+/* h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+} */
+
+h2 {
+  font-size: 1.6rem;
+}
+
+
+p {
+  margin: 0;
+}

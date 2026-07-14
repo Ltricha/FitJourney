@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "category": "Fruit",
+    "serving": "100 g",
+    "calories": 52,
+    "protein": 0.3,
+    "carbs": 14,
+    "fat": 0.2
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "category": "Fruit",
+    "serving": "100 g",
+    "calories": 89,
+    "protein": 1.1,
+    "carbs": 23,
+    "fat": 0.3
+  },
+  {
+    "id": 3,
+    "name": "Chicken Breast",
+    "category": "Meat",
+    "serving": "100 g",
+    "calories": 165,
+    "protein": 31,
+    "carbs": 0,
+    "fat": 3.6
+  },
+  {
+    "id": 4,
+    "name": "Salmon",
+    "category": "Fish",
+    "serving": "100 g",
+    "calories": 208,
+    "protein": 20,
+    "carbs": 0,
+    "fat": 13
+  },
+  {
+    "id": 5,
+    "name": "White Rice",
+    "category": "Grains",
+    "serving": "100 g",
+    "calories": 130,
+    "protein": 2.7,
+    "carbs": 28,
+    "fat": 0.3
+  },
+  {
+    "id": 6,
+    "name": "Brown Rice",
+    "category": "Grains",
+    "serving": "100 g",
+    "calories": 123,
+    "protein": 2.7,
+    "carbs": 26,
+    "fat": 1
+  },
+  {
+    "id": 7,
+    "name": "Broccoli",
+    "category": "Vegetables",
+    "serving": "100 g",
+    "calories": 34,
+    "protein": 2.8,
+    "carbs": 7,
+    "fat": 0.4
+  },
+  {
+    "id": 8,
+    "name": "Carrot",
+    "category": "Vegetables",
+    "serving": "100 g",
+    "calories": 41,
+    "protein": 0.9,
+    "carbs": 10,
+    "fat": 0.2
+  },
+  {
+    "id": 9,
+    "name": "Egg",
+    "category": "Dairy & Eggs",
+    "serving": "1 large (50 g)",
+    "calories": 72,
+    "protein": 6.3,
+    "carbs": 0.4,
+    "fat": 4.8
+  },
+  {
+    "id": 10,
+    "name": "Whole Milk",
+    "category": "Dairy & Eggs",
+    "serving": "100 ml",
+    "calories": 61,
+    "protein": 3.2,
+    "carbs": 4.8,
+    "fat": 3.3
+  },
+  {
+    "id": 11,
+    "name": "Greek Yogurt",
+    "category": "Dairy & Eggs",
+    "serving": "100 g",
+    "calories": 59,
+    "protein": 10,
+    "carbs": 3.6,
+    "fat": 0.4
+  },
+  {
+    "id": 12,
+    "name": "Cheddar Cheese",
+    "category": "Dairy & Eggs",
+    "serving": "100 g",
+    "calories": 402,
+    "protein": 25,
+    "carbs": 1.3,
+    "fat": 33
+  },
+  {
+    "id": 13,
+    "name": "Almonds",
+    "category": "Nuts",
+    "serving": "100 g",
+    "calories": 579,
+    "protein": 21,
+    "carbs": 22,
+    "fat": 50
+  },
+  {
+    "id": 14,
+    "name": "Peanut Butter",
+    "category": "Spreads",
+    "serving": "100 g",
+    "calories": 588,
+    "protein": 25,
+    "carbs": 20,
+    "fat": 50
+  },
+  {
+    "id": 15,
+    "name": "Oats",
+    "category": "Grains",
+    "serving": "100 g",
+    "calories": 389,
+    "protein": 17,
+    "carbs": 66,
+    "fat": 7
+  },
+  {
+    "id": 16,
+    "name": "Sweet Potato",
+    "category": "Vegetables",
+    "serving": "100 g",
+    "calories": 86,
+    "protein": 1.6,
+    "carbs": 20,
+    "fat": 0.1
+  },
+  {
+    "id": 17,
+    "name": "Avocado",
+    "category": "Fruit",
+    "serving": "100 g",
+    "calories": 160,
+    "protein": 2,
+    "carbs": 9,
+    "fat": 15
+  },
+  {
+    "id": 18,
+    "name": "Beef Steak",
+    "category": "Meat",
+    "serving": "100 g",
+    "calories": 271,
+    "protein": 25,
+    "carbs": 0,
+    "fat": 19
+  },
+  {
+    "id": 19,
+    "name": "Tuna",
+    "category": "Fish",
+    "serving": "100 g",
+    "calories": 132,
+    "protein": 29,
+    "carbs": 0,
+    "fat": 1
+  },
+  {
+    "id": 20,
+    "name": "Whole Wheat Bread",
+    "category": "Bakery",
+    "serving": "1 slice (40 g)",
+    "calories": 98,
+    "protein": 4,
+    "carbs": 18,
+    "fat": 1.2
+  }
+]
