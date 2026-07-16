@@ -1,0 +1,18 @@
+[{
+  "id": 1,
+  "email": "john.doe@example.com",
+  "password": "password",
+  "age": 25,
+  "height": 185,
+  "weight": 70,
+  "daily_calories_goal": 2000  
+},
+{
+  "id": 2,
+  "email": "jane.doe@example.com",
+  "password": "totallysecurepassword",
+  "age": 25,
+  "height": 170,
+  "weight": 60,
+  "daily_calories_goal": 1800  
+}]
